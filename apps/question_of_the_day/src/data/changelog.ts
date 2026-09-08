@@ -5,9 +5,16 @@ export type ChangelogRelease = {
 
 export const CHANGELOG: ChangelogRelease[] = [
   {
+    version: '1.1.2',
+    changes: [
+      'Classroom layout: The answer choices and student groups are arranged more comfortably across the screen.',
+      'Student names: New names appear at the top of each answer choice, while earlier names stay below.'
+    ]
+  },
+  {
     version: '1.1.1',
     changes: [
-      'Multi-touch dragging: Multiple students can now be moved at the same time on phones and tablets without mixing up names or leaving stuck drag previews.'
+      'Moving names: You can move more than one student name at a time on phones and tablets.'
     ]
   },
   {

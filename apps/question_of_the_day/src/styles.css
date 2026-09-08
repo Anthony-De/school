@@ -10,7 +10,7 @@
   --blue-bg: #eef7ff;
   --disabled-control-color: #a1a9b7;
   --disabled-control-bg: #f4f6f9;
-  --shadow: 0 10px 30px #28334d18;
+  --shadow: 0 6px 16px #28334d12;
 }
 * {
   box-sizing: border-box;
@@ -193,7 +193,7 @@ button {
 }
 .main {
   flex: 1;
-  padding: 20px;
+  padding: 20px 20px 20vh;
   display: grid;
   grid-template-columns: minmax(170px, 250px) minmax(0, 1fr) minmax(
       170px,
@@ -230,7 +230,7 @@ button {
   border-radius: 20px;
   padding: 14px;
   min-height: 300px;
-  align-self: start;
+  align-self: center;
   position: sticky;
   top: 118px;
 }
@@ -285,6 +285,8 @@ button {
 }
 .board {
   min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
 .answer-grid {
   display: grid;
@@ -292,9 +294,11 @@ button {
     var(--option-count),
     minmax(var(--option-min, 120px), 1fr)
   );
+  align-items: end;
   gap: 12px;
   overflow-x: auto;
   padding: 3px 3px 18px;
+  margin-top: auto;
 }
 .answer-column {
   background: white;
@@ -303,6 +307,8 @@ button {
   overflow: hidden;
   box-shadow: var(--shadow);
   min-width: 0;
+  display: flex;
+  flex-direction: column;
   transition:
     border-color 0.15s,
     background 0.15s,
@@ -320,7 +326,8 @@ button {
   font-weight: 900;
   font-size: 18px;
   background: #f8f6ff;
-  border-bottom: 2px solid var(--line);
+  border-top: 2px solid var(--line);
+  order: 2;
   overflow-wrap: anywhere;
 }
 .answer-head img {
@@ -332,8 +339,9 @@ button {
 .slots {
   padding: 9px;
   display: flex;
-  flex-direction: column;
+  flex-direction: column-reverse;
   gap: 7px;
+  order: 1;
 }
 .slot {
   min-height: 44px;
