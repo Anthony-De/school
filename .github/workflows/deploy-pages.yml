@@ -42,6 +42,7 @@ jobs:
         run: |
           mkdir -p pages/question_of_the_day
           cp -R apps/question_of_the_day/dist/. pages/question_of_the_day/
+          cp deploy/root-index.html pages/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
